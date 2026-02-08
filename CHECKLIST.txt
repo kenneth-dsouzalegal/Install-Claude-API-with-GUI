@@ -1,0 +1,103 @@
+================================================================================
+CURSOR IDE + ANTHROPIC CLAUDE API - SETUP CHECKLIST
+================================================================================
+
+Use this checklist to track your progress through the setup process.
+
+PHASE 1: INSTALLATION
+---------------------
+[ ] Read QUICK_START.md or CURSOR_SETUP_GUIDE.md
+[ ] Download Cursor IDE for your platform (cursor.sh)
+[ ] Install Cursor IDE
+[ ] Verify Cursor opens successfully
+[ ] (Linux only) Run ./install_cursor.sh to automate installation
+
+PHASE 2: API KEY SETUP
+----------------------
+[ ] Open browser and go to https://console.anthropic.com
+[ ] Create account or log in (use your Claude.ai email)
+[ ] Navigate to "API Keys" section
+[ ] Click "Create Key" button
+[ ] Copy the API key (starts with sk-ant-api03-...)
+[ ] Store the key securely (password manager or environment variable)
+[ ] (Optional) Run ./test_anthropic_api.sh to verify the key works
+
+PHASE 3: CURSOR CONFIGURATION
+-----------------------------
+[ ] Open Cursor IDE
+[ ] Press Cmd/Ctrl + , to open Settings
+[ ] Find the AI/Models configuration section
+[ ] Select Provider: Anthropic
+[ ] Paste your API key
+[ ] Select Model: claude-opus-4-6
+[ ] Save settings
+
+PHASE 4: TESTING
+----------------
+[ ] In Cursor, press Cmd/Ctrl + K to open AI chat
+[ ] Type a test query: "Write a hello world function in Python"
+[ ] Verify Claude responds with generated code
+[ ] Try another test: "Explain what this code does"
+[ ] Confirm the AI is working correctly
+
+PHASE 5: VERIFICATION
+--------------------
+[ ] Test autocomplete (start typing code)
+[ ] Test chat (Cmd/Ctrl + L)
+[ ] Test inline edits (Cmd/Ctrl + K)
+[ ] Check that the model is responding quickly
+[ ] Verify billing/usage in Anthropic console
+
+================================================================================
+
+TROUBLESHOOTING GUIDE:
+
+If API key doesn't work:
+  → Check it starts with "sk-ant-"
+  → Ensure no extra spaces when pasting
+  → Verify billing is set up at console.anthropic.com
+  → Try creating a new key
+
+If model is unavailable:
+  → Try claude-sonnet-4-5 instead
+  → Check your API plan permissions
+  → Verify account status in Anthropic console
+
+If Cursor doesn't connect:
+  → Check internet connection
+  → Restart Cursor IDE
+  → Check firewall settings
+  → Verify API key is correct
+
+================================================================================
+
+ALTERNATIVE MODELS:
+  - claude-opus-4-6    (most capable, slower)
+  - claude-sonnet-4-5  (balanced, recommended)
+  - claude-haiku-4-0   (fastest, simple tasks)
+
+KEYBOARD SHORTCUTS:
+  - Cmd/Ctrl + K  : Inline AI edit
+  - Cmd/Ctrl + L  : AI chat
+  - Cmd/Ctrl + ,  : Settings
+
+RESOURCES:
+  - Cursor Docs : https://cursor.sh/docs
+  - API Docs    : https://docs.anthropic.com
+  - Console     : https://console.anthropic.com
+  - Support     : https://cursor.sh/support
+
+================================================================================
+
+NOTES:
+_____________________________________________________________________________
+_____________________________________________________________________________
+_____________________________________________________________________________
+_____________________________________________________________________________
+_____________________________________________________________________________
+
+API KEY (last 4 digits only for reference): ____
+
+DATE COMPLETED: _______________
+
+================================================================================

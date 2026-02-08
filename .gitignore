@@ -1,0 +1,16 @@
+# API Keys and Secrets
+.env
+.env.local
+*.key
+*_key.txt
+api_key.txt
+
+# Cursor IDE
+cursor.AppImage
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
